@@ -1,0 +1,6 @@
+c48abe3 HEAD@{0}: merge feature-welcome-message: Fast-forward
+23c2a58 HEAD@{1}: checkout: moving from feature-welcome-message to main
+c48abe3 HEAD@{2}: commit: Added welcome message to hello.txt
+23c2a58 HEAD@{3}: checkout: moving from main to feature-welcome-message
+23c2a58 HEAD@{4}: commit: Added hello.txt
+fc44809 HEAD@{5}: commit (initial): Initial commit
